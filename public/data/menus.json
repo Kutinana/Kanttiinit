@@ -43,7 +43,7 @@
       }
     ],
     "2026-12-24": [],
-    "2026-12-19": [],
+    "2026-12-20": [],
     "2026-12-22": [
       {
         "title": "Possua panang curryssa",
@@ -88,66 +88,6 @@
   "5": {},
   "7": {},
   "12": {
-    "2026-12-19": [
-      {
-        "title": "Chili-inkiväärimarinoitua härkäpapu -bowl",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Chili con Härkis",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Kasviskepukoita & yrttidippiä",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Unlimited bolognese -pastavuoka",
-        "properties": [
-          "VV"
-        ]
-      },
-      {
-        "title": "Patonkibaari",
-        "properties": []
-      },
-      {
-        "title": "Lohipihvejä & sitruunakermaviilidippiä",
-        "properties": [
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Uunimakkara ja sinappikastike",
-        "properties": [
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Vaalea riisi",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Puoloffee purkissa",
-        "properties": [
-          "L"
-        ]
-      }
-    ],
     "2026-12-21": [
       {
         "title": "Ravintola aukioloaika 11.00-17.00",
@@ -498,80 +438,7 @@
       }
     ]
   },
-  "17": {
-    "2026-12-19": [
-      {
-        "title": "Kasvisjauhispihvejä & Paahdettua valkosipuli-seesamdippiä",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Kookos-tofukorma",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Pyttipannu Peas of Heaven",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": " Miso-Herkkusieniratatouille",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Turkkilainen pasta & soijajogurttikastike",
-        "properties": [
-          "VV"
-        ]
-      },
-      {
-        "title": "Perunagnochi-kasvisvuoka",
-        "properties": [
-          "VV"
-        ]
-      },
-      {
-        "title": "Broileria pestokastikkeessa",
-        "properties": [
-          "G",
-          "LL"
-        ]
-      },
-      {
-        "title": "Lime-persiljakalaa, Wasabi-Rucolakastiketta",
-        "properties": [
-          "L"
-        ]
-      },
-      {
-        "title": "Gnocchi-tonnikalapaistos",
-        "properties": [
-          "L"
-        ]
-      },
-      {
-        "title": "Tempurapaneroituja kalapaloja & Appelsiini-remoulade",
-        "properties": []
-      },
-      {
-        "title": "Smoothie, ruusunmarja",
-        "properties": [
-          "G",
-          "L"
-        ]
-      }
-    ]
-  },
+  "17": {},
   "24": {},
   "25": {},
   "26": {},
@@ -716,23 +583,7 @@
   "34": {},
   "37": {},
   "38": {},
-  "39": {
-    "2026-12-19": [
-      {
-        "title": "Rapeat kalapalat, tartarkastike",
-        "properties": [
-          "L"
-        ]
-      },
-      {
-        "title": " Kermaperunat",
-        "properties": [
-          "G",
-          "L"
-        ]
-      }
-    ]
-  },
+  "39": {},
   "41": {},
   "42": {},
   "45": {},
@@ -1039,12 +890,6 @@
         "title": "Ravintola suljettu.",
         "properties": []
       }
-    ],
-    "2026-12-19": [
-      {
-        "title": "Ravintola suljettu.",
-        "properties": []
-      }
     ]
   },
   "82": {},
@@ -1169,46 +1014,6 @@
           "H",
           "M",
           "VV"
-        ]
-      }
-    ],
-    "2026-12-19": [
-      {
-        "title": "Luomutofua kookos-currykastikeessa",
-        "properties": [
-          "E",
-          "G",
-          "H",
-          "M",
-          "VV"
-        ]
-      },
-      {
-        "title": "Täysjyväriisiä",
-        "properties": [
-          "E",
-          "G",
-          "H",
-          "M",
-          "VV"
-        ]
-      },
-      {
-        "title": "Paahdettuja rakuunaporkkanoita",
-        "properties": [
-          "E",
-          "G",
-          "H",
-          "L",
-          "M",
-          "VV"
-        ]
-      },
-      {
-        "title": "Kievin broilerpyörykät",
-        "properties": [
-          "G",
-          "L"
         ]
       }
     ]
