@@ -150,11 +150,11 @@
     "menuUrl": "https://unicafe.fi/wp-json/swiss/v1/restaurants?lang=%lang%#metsatalo",
     "address": "Fabianinkatu 39, 00170 Helsinki",
     "openingHours": [
-      "10:30 - 14:30",
-      "10:30 - 14:30",
-      "10:30 - 14:30",
-      "10:30 - 14:30",
-      "10:30 - 14:30",
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
     ]
@@ -511,12 +511,12 @@
     "address": "Otaniementie 12, 02150 Espoo",
     "openingHours": [
       "11:00 - 15:00",
+      null,
       "11:00 - 15:00",
       "11:00 - 15:00",
       "11:00 - 15:00",
-      "11:00 - 15:00",
-      "11:00 - 15:00",
-      "11:00 - 15:00"
+      null,
+      null
     ]
   },
   {
@@ -910,12 +910,12 @@
     "menuUrl": "https://menssa.fi/lounas/",
     "address": "Otakaari 7 B",
     "openingHours": [
-      "11:00 - 19:00",
-      "11:00 - 19:00",
-      "11:00 - 19:00",
-      "11:00 - 19:00",
-      "11:00 - 19:00",
-      "11:00 - 19:00",
+      "11:00 - 15:00",
+      "11:00 - 15:00",
+      "11:00 - 15:00",
+      "11:00 - 15:00",
+      "11:00 - 15:00",
+      null,
       null
     ]
   },
