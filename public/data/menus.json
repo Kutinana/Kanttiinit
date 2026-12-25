@@ -2,7 +2,6 @@
   "1": {},
   "2": {},
   "3": {
-    "2026-12-24": [],
     "2026-12-25": [],
     "2026-12-28": [
       {
@@ -135,17 +134,60 @@
           "VV"
         ]
       }
+    ],
+    "2026-12-31": [
+      {
+        "title": "Teriyakipossua nuudeleilla",
+        "properties": [
+          "M"
+        ]
+      },
+      {
+        "title": "Pannukakku",
+        "properties": [
+          "L",
+          "S"
+        ]
+      },
+      {
+        "title": "Tofua ja kasviksia teriyakikastikkeessa",
+        "properties": [
+          "A+",
+          "M",
+          "VV"
+        ]
+      },
+      {
+        "title": "Marinoitu päärynä-sinihomejuusto salaatti",
+        "properties": [
+          "A+",
+          "G",
+          "L",
+          "S"
+        ]
+      },
+      {
+        "title": "Chipotle-kanaburger",
+        "properties": [
+          "A+",
+          "L",
+          "S"
+        ]
+      },
+      {
+        "title": "Hernekeitto (myös vegaani)",
+        "properties": [
+          "A+",
+          "G",
+          "M",
+          "S"
+        ]
+      }
     ]
   },
   "5": {},
   "7": {},
   "12": {
-    "2026-12-24": [
-      {
-        "title": "Ravintola suljettu",
-        "properties": []
-      }
-    ],
     "2026-12-25": [
       {
         "title": "Ravintola suljettu",
@@ -352,42 +394,6 @@
   },
   "13": {},
   "16": {
-    "2026-12-24": [
-      {
-        "title": "Kaalikääryleitä & puolukkahilloa",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Chili sin carne kasvisnyhdöllä",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Kirsikkatomaatti-linssilasagnette",
-        "properties": [
-          "VV"
-        ]
-      },
-      {
-        "title": "Höyrytetty riisi",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Banaani-kaurapaistos, vaniljavaahtoa",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      }
-    ],
     "2026-12-25": [
       {
         "title": "Kvinoapyöryköitä & Chimicurri-kastiketta",
@@ -435,12 +441,6 @@
   "26": {},
   "27": {},
   "32": {
-    "2026-12-24": [
-      {
-        "title": "Hyvää joulua!",
-        "properties": []
-      }
-    ],
     "2026-12-25": [
       {
         "title": "Hyvää joulua!",
@@ -615,50 +615,6 @@
   "38": {},
   "39": {},
   "41": {
-    "2026-12-24": [
-      {
-        "title": "Tulista luomulinssipataa",
-        "properties": [
-          "G",
-          "M",
-          "O+"
-        ]
-      },
-      {
-        "title": "Pollo limonello – sitruunaista kanapastaa",
-        "properties": [
-          "L",
-          "O+"
-        ]
-      },
-      {
-        "title": "Luomuhernekeittoa possun&pekonin kera",
-        "properties": [
-          "G",
-          "M"
-        ]
-      },
-      {
-        "title": "Luomuhernekeittoa porkkanan&luomutofun kera",
-        "properties": [
-          "G",
-          "M",
-          "S+"
-        ]
-      },
-      {
-        "title": "Kreikkalainen salaatti",
-        "properties": [
-          "G"
-        ]
-      },
-      {
-        "title": "Luomupannukakkua, hilloa & kermavaahtoa",
-        "properties": [
-          "L"
-        ]
-      }
-    ],
     "2026-12-25": [
       {
         "title": "HYVÄÄ UUTTA VUOTTA– OLEMME AUKI MYÖS ENSI VIIKOLLA!",
@@ -868,12 +824,6 @@
   "54": {},
   "55": {},
   "59": {
-    "2026-12-24": [
-      {
-        "title": "Ravintola suljettu avaamme jälleen tammikuussa 4.päivä maanantaina.",
-        "properties": []
-      }
-    ],
     "2026-12-25": [
       {
         "title": "Ravintola suljettu avaamme jälleen tammikuussa 4.päivä maanantaina.",
@@ -889,12 +839,6 @@
   "69": {},
   "71": {},
   "72": {
-    "2026-12-24": [
-      {
-        "title": "Hyvää joulua ja onnellista uutta vuotta!",
-        "properties": []
-      }
-    ],
     "2026-12-25": [
       {
         "title": "Hyvää joulua ja onnellista uutta vuotta!",
@@ -907,12 +851,6 @@
   "75": {},
   "80": {},
   "81": {
-    "2026-12-24": [
-      {
-        "title": "Ravintola suljettu.",
-        "properties": []
-      }
-    ],
     "2026-12-25": [
       {
         "title": "Ravintola suljettu.",
@@ -1061,49 +999,6 @@
   "82": {},
   "83": {},
   "84": {
-    "2026-12-24": [
-      {
-        "title": "Linssi keitto",
-        "properties": [
-          "G",
-          "S",
-          "VV"
-        ]
-      },
-      {
-        "title": "Curry kanaa",
-        "properties": [
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Sienirisotto",
-        "properties": [
-          "G"
-        ]
-      },
-      {
-        "title": "JASMIN RIISI",
-        "properties": [
-          "G",
-          "S",
-          "VV"
-        ]
-      },
-      {
-        "title": "Kasvikset",
-        "properties": [
-          "G",
-          "S",
-          "VV"
-        ]
-      },
-      {
-        "title": "ERIKOIS SALAATTIPÖYTÄ",
-        "properties": []
-      }
-    ],
     "2026-12-25": [
       {
         "title": "Kasvissosekeitto",
