@@ -2,7 +2,6 @@
   "1": {},
   "2": {},
   "3": {
-    "2026-12-25": [],
     "2026-12-28": [
       {
         "title": "LIhapyörykät tomaattikastikkeessa",
@@ -183,17 +182,12 @@
           "S"
         ]
       }
-    ]
+    ],
+    "2026-12-26": []
   },
   "5": {},
   "7": {},
   "12": {
-    "2026-12-25": [
-      {
-        "title": "Ravintola suljettu",
-        "properties": []
-      }
-    ],
     "2026-12-26": [
       {
         "title": "Ravintola suljettu",
@@ -393,60 +387,13 @@
     ]
   },
   "13": {},
-  "16": {
-    "2026-12-25": [
-      {
-        "title": "Kvinoapyöryköitä & Chimicurri-kastiketta",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": " Quorn bolognese",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Kanabolognese",
-        "properties": [
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Gluteenitonta kauraa ",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Pasta",
-        "properties": [
-          "VV"
-        ]
-      },
-      {
-        "title": "Tuorepuuro Mustikka-banaani",
-        "properties": []
-      }
-    ]
-  },
+  "16": {},
   "17": {},
   "24": {},
   "25": {},
   "26": {},
   "27": {},
   "32": {
-    "2026-12-25": [
-      {
-        "title": "Hyvää joulua!",
-        "properties": []
-      }
-    ],
     "2026-12-28": [
       {
         "title": " Pikkupyöryköitä arrabbiatakastikkeessa",
@@ -614,33 +561,10 @@
   "37": {},
   "38": {},
   "39": {},
-  "41": {
-    "2026-12-25": [
-      {
-        "title": "HYVÄÄ UUTTA VUOTTA– OLEMME AUKI MYÖS ENSI VIIKOLLA!",
-        "properties": []
-      },
-      {
-        "title": "Aamupala tauolla 6.1.27 saakka, lounas normaalisti arkisin 10.30-14.00",
-        "properties": []
-      }
-    ]
-  },
+  "41": {},
   "42": {},
   "45": {},
-  "47": {
-    "2026-12-25": [
-      {
-        "title": "Jälkiruoka: Kahvi",
-        "properties": [
-          "G",
-          "L",
-          "M",
-          "VV"
-        ]
-      }
-    ]
-  },
+  "47": {},
   "49": {
     "2026-12-28": [
       {
@@ -823,14 +747,7 @@
   "53": {},
   "54": {},
   "55": {},
-  "59": {
-    "2026-12-25": [
-      {
-        "title": "Ravintola suljettu avaamme jälleen tammikuussa 4.päivä maanantaina.",
-        "properties": []
-      }
-    ]
-  },
+  "59": {},
   "61": {},
   "65": {},
   "66": {},
@@ -838,25 +755,12 @@
   "68": {},
   "69": {},
   "71": {},
-  "72": {
-    "2026-12-25": [
-      {
-        "title": "Hyvää joulua ja onnellista uutta vuotta!",
-        "properties": []
-      }
-    ]
-  },
+  "72": {},
   "73": {},
   "74": {},
   "75": {},
   "80": {},
   "81": {
-    "2026-12-25": [
-      {
-        "title": "Ravintola suljettu.",
-        "properties": []
-      }
-    ],
     "2026-12-26": [
       {
         "title": "Ravintola suljettu.",
@@ -998,51 +902,6 @@
   },
   "82": {},
   "83": {},
-  "84": {
-    "2026-12-25": [
-      {
-        "title": "Kasvissosekeitto",
-        "properties": [
-          "G",
-          "M",
-          "S",
-          "VV"
-        ]
-      },
-      {
-        "title": "Kalaa kasviksilla",
-        "properties": [
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Kasvis-riisi paistos",
-        "properties": [
-          "G"
-        ]
-      },
-      {
-        "title": "JASMIN RIISI",
-        "properties": [
-          "G",
-          "S",
-          "VV"
-        ]
-      },
-      {
-        "title": "Kasvikset",
-        "properties": [
-          "G",
-          "S",
-          "VV"
-        ]
-      },
-      {
-        "title": "ERIKOIS SALAATTIPÖYTÄ",
-        "properties": []
-      }
-    ]
-  },
+  "84": {},
   "85": {}
 }
