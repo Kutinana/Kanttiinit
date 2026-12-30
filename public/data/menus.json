@@ -2,46 +2,47 @@
   "1": {},
   "2": {},
   "3": {
-    "2026-12-29": [
+    "2027-01-05": [
       {
-        "title": "kanaviillokki",
+        "title": "Kung pao kana",
         "properties": [
-          "L",
-          "S"
+          "A+",
+          "M"
         ]
       },
       {
-        "title": "Vegaaninen punainen curry",
+        "title": "Kung pao tofu",
         "properties": [
-          "G",
+          "A+",
+          "M",
+          "VV"
+        ]
+      },
+      {
+        "title": "Juures-kvinoasalaatti, ranchkastiketta",
+        "properties": [
+          "A+",
           "M",
           "S",
           "VV"
         ]
       },
       {
-        "title": "Bataatti-fetasalaatti, lehtikaalipesto",
+        "title": "Karitsa-nautamureketta, kermainen sienikastike, juureksia",
         "properties": [
           "A+",
-          "G",
           "L",
           "S"
         ]
       },
       {
-        "title": "Possutortilla, nachot, salsa",
+        "title": "Belugalinssi-juureskeitto",
         "properties": [
           "A+",
-          "M",
-          "S"
-        ]
-      },
-      {
-        "title": "Siskonmakkarakeitto",
-        "properties": [
           "G",
           "M",
-          "S"
+          "S",
+          "VV"
         ]
       }
     ],
@@ -233,54 +234,6 @@
   "5": {},
   "7": {},
   "12": {
-    "2026-12-29": [
-      {
-        "title": "Ravintola aukioloaika 11.00-17.00",
-        "properties": []
-      },
-      {
-        "title": "Hoi Sin-luomutofu bowl",
-        "properties": [
-          "VV"
-        ]
-      },
-      {
-        "title": "Falafelpuikko, soijajogurttitzaziki",
-        "properties": []
-      },
-      {
-        "title": "Limonello luomutofukastike",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Patonkibaari",
-        "properties": []
-      },
-      {
-        "title": "Kana Korma",
-        "properties": [
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Vaalea riisi",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Vaahdotettua Skyriä, puolukkaa ja kinuskia",
-        "properties": [
-          "G",
-          "L"
-        ]
-      }
-    ],
     "2026-12-30": [
       {
         "title": "Ravintola aukioloaika 11.00-17.00",
@@ -301,6 +254,13 @@
       },
       {
         "title": "Kikhernekastike Tikka masala",
+        "properties": [
+          "G",
+          "VV"
+        ]
+      },
+      {
+        "title": "Falafelpuikkoja ja sitruuna-tahinidippiä ",
         "properties": [
           "G",
           "VV"
@@ -343,7 +303,14 @@
         ]
       },
       {
-        "title": "Italialaisia kasvispyöryköitä & Gremolatadippi",
+        "title": "7569 Punajuuripyörykät ja Herkkusienikastike",
+        "properties": [
+          "G",
+          "VV"
+        ]
+      },
+      {
+        "title": "Limonello luomutofukastike",
         "properties": [
           "G",
           "VV"
@@ -383,48 +350,6 @@
   "26": {},
   "27": {},
   "32": {
-    "2026-12-29": [
-      {
-        "title": "Kasvis-papukroketti ja pestodippi",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Currykastike mehevillä suikaleilla & mustaherukkahilloa",
-        "properties": [
-          "VV"
-        ]
-      },
-      {
-        "title": "Kalapuikot ja tartarkastiketta",
-        "properties": [
-          "L"
-        ]
-      },
-      {
-        "title": "Keitetty peruna",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Gluteenitonta kauraa ",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Omena-tyrnimousse",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      }
-    ],
     "2026-12-30": [
       {
         "title": "Makaronilaatikko",
@@ -436,6 +361,12 @@
         "title": "Voipapupyöryköitä ja dijon-dippi",
         "properties": [
           "G",
+          "VV"
+        ]
+      },
+      {
+        "title": "Currykastike mehevillä suikaleilla ",
+        "properties": [
           "VV"
         ]
       },
@@ -454,9 +385,17 @@
         ]
       },
       {
-        "title": " Punaherukkavispipuuro",
+        "title": "Keitetty peruna",
         "properties": [
+          "G",
           "VV"
+        ]
+      },
+      {
+        "title": "Punaherukkarahka",
+        "properties": [
+          "G",
+          "L"
         ]
       }
     ],
@@ -514,40 +453,6 @@
   "38": {},
   "39": {},
   "41": {
-    "2026-12-29": [
-      {
-        "title": "Jauhismurulla ja fetalla täytettyjä paprikoita",
-        "properties": [
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Friteerattua turskaa ja remouladekastiketta",
-        "properties": []
-      },
-      {
-        "title": "Kanakeittoa thaimaalaisittain",
-        "properties": [
-          "G",
-          "M",
-          "O+"
-        ]
-      },
-      {
-        "title": "Prosciuttosalaatti",
-        "properties": [
-          "G",
-          "M"
-        ]
-      },
-      {
-        "title": "Raparperipaistosta ja vaniljajäätelöä",
-        "properties": [
-          "L"
-        ]
-      }
-    ],
     "2026-12-30": [
       {
         "title": "Luomutofua tandorkastikkeessa",
@@ -646,44 +551,6 @@
   "42": {},
   "45": {},
   "47": {
-    "2026-12-29": [
-      {
-        "title": "Kasvislounas: Kasvispyttipannu",
-        "properties": [
-          "L",
-          "M",
-          "VV"
-        ]
-      },
-      {
-        "title": "Lounas 1: Kukkoa viinissä",
-        "properties": [
-          "G",
-          "L",
-          "M"
-        ]
-      },
-      {
-        "title": "Lounas 2: Kirjolohi-silakkamurekepihvi",
-        "properties": [
-          "L"
-        ]
-      },
-      {
-        "title": "Lounas 2:  Kapris-kermaviilikastike",
-        "properties": [
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Jälkiruoka: Puolukkarahka",
-        "properties": [
-          "G",
-          "L"
-        ]
-      }
-    ],
     "2026-12-30": [
       {
         "title": "Aamupala: Margariini",
@@ -693,6 +560,15 @@
       },
       {
         "title": "Kasvislounas: Mausteinen Unlimitedpyörykkä-tomaattipata",
+        "properties": [
+          "G",
+          "L",
+          "M",
+          "VV"
+        ]
+      },
+      {
+        "title": "Kasvislounas:  Kormakastike",
         "properties": [
           "G",
           "L",
@@ -773,56 +649,6 @@
     ]
   },
   "49": {
-    "2026-12-29": [
-      {
-        "title": "Chili con Härkis",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Kasviskepukat & tzatzikikastiketta",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Tuorejuusto-tonnikalapasta",
-        "properties": [
-          "L"
-        ]
-      },
-      {
-        "title": "Bratwurstipyöryköitä Arrabiattakastikeessa",
-        "properties": [
-          "G",
-          "M"
-        ]
-      },
-      {
-        "title": "Keitetty ja kuorittu peruna",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Höyrytetty riisi",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Ananaskiisseli",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      }
-    ],
     "2026-12-30": [
       {
         "title": "Bataattipihvit, minttusoijajogurttia",
@@ -852,7 +678,7 @@
         ]
       },
       {
-        "title": "Pasta",
+        "title": "Spagetti",
         "properties": [
           "VV"
         ]
@@ -926,107 +752,9 @@
   },
   "50": {},
   "52": {
-    "2026-12-29": [
-      {
-        "title": "Vegaaninen Kasvislounas : Chili con Vege Unlimited® jauhismurusta",
-        "properties": [
-          "A+",
-          "G",
-          "L",
-          "M",
-          "O+",
-          "VV"
-        ]
-      },
-      {
-        "title": "Vegaaninen Kasvislounas : Riisiä ja kotimaista kauraa",
-        "properties": [
-          "A+",
-          "G",
-          "L",
-          "M",
-          "VV"
-        ]
-      },
-      {
-        "title": "Lounas : Juustokuorrutettua uunimakkaraa 1 kpl",
-        "properties": [
-          "A+",
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Lounas : Perunamuusia",
-        "properties": [
-          "A+",
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Chef´s Kitchen : THE BLOC BRG",
-        "properties": [
-          "A+",
-          "A+",
-          "A+",
-          "G",
-          "G",
-          "G",
-          "L",
-          "L",
-          "L",
-          "M",
-          "M",
-          "VV"
-        ]
-      },
-      {
-        "title": "Chef´s Kitchen : VEGAN BLOC BRG",
-        "properties": [
-          "A+",
-          "G",
-          "G",
-          "L",
-          "L",
-          "L",
-          "M",
-          "M",
-          "M",
-          "VV",
-          "VV",
-          "VV"
-        ]
-      },
-      {
-        "title": "Chef´s Kitchen : Vegeviipaleet",
-        "properties": [
-          "G",
-          "L",
-          "M",
-          "VV"
-        ]
-      },
-      {
-        "title": "Pizzat: Vuohenjuusto-punajuuripizza ja rucolaa",
-        "properties": [
-          "A+",
-          "LL",
-          "O+"
-        ]
-      },
-      {
-        "title": "Pizzat: Harissakatkarapu-ja avocadopizza, sipulia",
-        "properties": [
-          "A+",
-          "L",
-          "O+"
-        ]
-      }
-    ],
     "2026-12-30": [
       {
-        "title": "Vegaaninen Kasvislounas : Vehnätortillat",
+        "title": "Vegaaninen Kasvislounas : Vehnätortillat 2 kpl",
         "properties": [
           "A+",
           "L",
@@ -1035,7 +763,7 @@
         ]
       },
       {
-        "title": "Vegaaninen Kasvislounas : TexMex paprikatäytettä\n",
+        "title": "Vegaaninen Kasvislounas : TexMex kasvistäytettä",
         "properties": [
           "A+",
           "L",
@@ -1064,7 +792,7 @@
         ]
       },
       {
-        "title": "Lounas : Vehnätortillat",
+        "title": "Lounas : Vehnätortillat 2 kpl",
         "properties": [
           "A+",
           "L",
@@ -1143,7 +871,7 @@
         ]
       },
       {
-        "title": "Pizzat: Harissa katkarapu-ja avocadopizza, sipulia",
+        "title": "Pizzat: Harissakatkarapu-ja avocadopizza, sipulia",
         "properties": [
           "A+",
           "L",
@@ -1246,12 +974,6 @@
   "54": {},
   "55": {},
   "59": {
-    "2026-12-29": [
-      {
-        "title": "Ravintola suljettu avaamme jälleen tammikuussa 4.päivä maanantaina.",
-        "properties": []
-      }
-    ],
     "2026-12-30": [
       {
         "title": "Ravintola suljettu avaamme jälleen tammikuussa 4.päivä maanantaina.",
@@ -1286,7 +1008,14 @@
   "81": {
     "2026-12-30": [
       {
-        "title": "Nyhtökauraa tomaattikastikkeessa",
+        "title": "Kasvisbolognese",
+        "properties": [
+          "G",
+          "VV"
+        ]
+      },
+      {
+        "title": "Kaalilaatikkoa ja pikkelöityä puolukkaa",
         "properties": [
           "G",
           "VV"
@@ -1300,15 +1029,15 @@
         ]
       },
       {
-        "title": "Gluteenitonta kauraa ",
+        "title": "Pasta",
         "properties": [
-          "G",
           "VV"
         ]
       },
       {
-        "title": "Pasta",
+        "title": "Keitetty peruna",
         "properties": [
+          "G",
           "VV"
         ]
       },
@@ -1349,98 +1078,11 @@
           "VV"
         ]
       }
-    ],
-    "2026-12-29": [
-      {
-        "title": "Kaalilaatikkoa ja pikkelöityä puolukkaa",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Peas of heaven chorizo pataa",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Broileria pestokastikkeessa",
-        "properties": [
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Gluteenitonta kauraa ",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Keitetty peruna",
-        "properties": [
-          "G",
-          "VV"
-        ]
-      },
-      {
-        "title": "Marjarahka",
-        "properties": [
-          "G",
-          "L"
-        ]
-      }
     ]
   },
   "82": {},
   "83": {},
   "84": {
-    "2026-12-29": [
-      {
-        "title": "Tomaattikeitto",
-        "properties": [
-          "G",
-          "S",
-          "VV"
-        ]
-      },
-      {
-        "title": "Kalaa sitruunakastikkeessa",
-        "properties": [
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Kasvis risotto",
-        "properties": [
-          "G"
-        ]
-      },
-      {
-        "title": "JASMIN RIISI",
-        "properties": [
-          "G",
-          "S",
-          "VV"
-        ]
-      },
-      {
-        "title": "Kasvikset",
-        "properties": [
-          "G",
-          "S",
-          "VV"
-        ]
-      },
-      {
-        "title": "ERIKOIS SALAATTIPÖYTÄ",
-        "properties": []
-      }
-    ],
     "2026-12-30": [
       {
         "title": "Kasvis keitto",
@@ -1531,47 +1173,6 @@
     ]
   },
   "85": {
-    "2026-12-29": [
-      {
-        "title": "Tofu-teriyakikastiketta",
-        "properties": [
-          "E",
-          "G",
-          "H",
-          "M",
-          "VV"
-        ]
-      },
-      {
-        "title": "Basmatiriisiä",
-        "properties": [
-          "E",
-          "G",
-          "H",
-          "M",
-          "VV"
-        ]
-      },
-      {
-        "title": "Inkiväärillä maustettua paahdettua kiinankaalia ja porkkanaa",
-        "properties": [
-          "E",
-          "G",
-          "H",
-          "M",
-          "VV"
-        ]
-      },
-      {
-        "title": "Broiler-teriyakikastiketta",
-        "properties": [
-          "E",
-          "G",
-          "H",
-          "M"
-        ]
-      }
-    ],
     "2026-12-30": [
       {
         "title": "Tomaattinen linssi-kasvispata",
@@ -1805,6 +1406,56 @@
           "G",
           "H",
           "M"
+        ]
+      }
+    ],
+    "2027-01-08": [
+      {
+        "title": "Soijaa ja juureksia yrttimaustekastikkeessa",
+        "properties": [
+          "E",
+          "G",
+          "H",
+          "M",
+          "VV"
+        ]
+      },
+      {
+        "title": "Basmatiriisiä",
+        "properties": [
+          "E",
+          "G",
+          "H",
+          "M",
+          "VV"
+        ]
+      },
+      {
+        "title": "Paahdettua punakaalia",
+        "properties": [
+          "G",
+          "H",
+          "M",
+          "VV"
+        ]
+      },
+      {
+        "title": "Kermaista pippuripossupataa",
+        "properties": [
+          "E",
+          "G",
+          "H",
+          "L"
+        ]
+      },
+      {
+        "title": "Keitettyjä perunoita",
+        "properties": [
+          "E",
+          "G",
+          "H",
+          "M",
+          "VV"
         ]
       }
     ]
