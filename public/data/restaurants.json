@@ -720,26 +720,6 @@
     ]
   },
   {
-    "id": 71,
-    "name": "Myöhä Café & Bar",
-    "areaId": 2,
-    "priceCategory": "student",
-    "latitude": 60.16905242513056,
-    "longitude": 24.94084239006043,
-    "url": "https://unicafe.fi/myoha/",
-    "menuUrl": "https://unicafe.fi/wp-json/swiss/v1/restaurants?lang=%lang%#myoha",
-    "address": "Mannerheimintie 3, Helsinki",
-    "openingHours": [
-      "11:00 - 14:00",
-      "11:00 - 14:00",
-      "11:00 - 14:00",
-      "11:00 - 14:00",
-      "11:00 - 14:00",
-      null,
-      null
-    ]
-  },
-  {
     "id": 72,
     "name": "Chemicum Opettajien ravintola",
     "areaId": 7,
