@@ -102,7 +102,7 @@
         ]
       }
     ],
-    "2027-01-01": [],
+    "2027-01-02": [],
     "2027-01-04": [
       {
         "title": "Tomaattinen salamipasta",
@@ -150,16 +150,6 @@
   "5": {},
   "7": {},
   "12": {
-    "2027-01-01": [
-      {
-        "title": "Ravintola suljettu",
-        "properties": []
-      },
-      {
-        "title": "Patonkibaari",
-        "properties": []
-      }
-    ],
     "2027-01-02": [
       {
         "title": "Ravintola suljettu",
@@ -356,12 +346,6 @@
   "26": {},
   "27": {},
   "32": {
-    "2027-01-01": [
-      {
-        "title": "Hyvää Uuttavuotta !",
-        "properties": []
-      }
-    ],
     "2027-01-04": [
       {
         "title": "Kasvisjauhispyöryköitä ja paprikadippi",
@@ -529,58 +513,11 @@
   "37": {},
   "38": {},
   "39": {},
-  "41": {
-    "2027-01-01": [
-      {
-        "title": "Butter luomutofu",
-        "properties": [
-          "G",
-          "L",
-          "O+",
-          "S+"
-        ]
-      },
-      {
-        "title": "Pasta bolognese",
-        "properties": [
-          "G",
-          "M",
-          "O+"
-        ]
-      },
-      {
-        "title": "Tomaatti-mascarponekeittoa",
-        "properties": [
-          "G",
-          "O+"
-        ]
-      },
-      {
-        "title": "Kanasalaatti",
-        "properties": [
-          "G",
-          "M",
-          "N+"
-        ]
-      },
-      {
-        "title": "Banaanikakkua",
-        "properties": [
-          "L"
-        ]
-      }
-    ]
-  },
+  "41": {},
   "42": {},
   "45": {},
   "47": {},
   "49": {
-    "2027-01-01": [
-      {
-        "title": "Hyvää uutta vuotta!",
-        "properties": []
-      }
-    ],
     "2027-01-05": [
       {
         "title": "Unlimited sipulipihvejä",
@@ -791,14 +728,7 @@
   "53": {},
   "54": {},
   "55": {},
-  "59": {
-    "2027-01-01": [
-      {
-        "title": "Ravintola suljettu avaamme jälleen tammikuussa 4.päivä maanantaina.",
-        "properties": []
-      }
-    ]
-  },
+  "59": {},
   "61": {},
   "65": {},
   "66": {},
@@ -806,38 +736,7 @@
   "68": {},
   "69": {},
   "72": {},
-  "73": {
-    "2027-01-01": [
-      {
-        "title": "Kasvistortilla*",
-        "properties": []
-      },
-      {
-        "title": "Naudanliha tortillaa*",
-        "properties": []
-      },
-      {
-        "title": "Maa-artisokkasosekeittoa",
-        "properties": [
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Katkarapusalaatti",
-        "properties": [
-          "G",
-          "L"
-        ]
-      },
-      {
-        "title": "Taatelikakkua",
-        "properties": [
-          "L"
-        ]
-      }
-    ]
-  },
+  "73": {},
   "74": {
     "2027-01-06": [
       {
@@ -1016,12 +915,6 @@
   "75": {},
   "80": {},
   "81": {
-    "2027-01-01": [
-      {
-        "title": "Ravintola suljettu.",
-        "properties": []
-      }
-    ],
     "2027-01-02": [
       {
         "title": "Ravintola suljettu.",
@@ -1191,15 +1084,66 @@
   },
   "82": {},
   "83": {},
-  "84": {
-    "2027-01-01": [
-      {
-        "title": "Vain Pizza",
-        "properties": []
-      }
-    ]
-  },
+  "84": {},
   "85": {
+    "2027-01-11": [
+      {
+        "title": "Intialaisia nyhtökaura-linssipihvejä",
+        "properties": [
+          "G",
+          "H",
+          "VV"
+        ]
+      },
+      {
+        "title": "Tulista tomaattikastiketta",
+        "properties": [
+          "E",
+          "G",
+          "H",
+          "M",
+          "VV"
+        ]
+      },
+      {
+        "title": "Basmatiriisiä",
+        "properties": [
+          "E",
+          "G",
+          "H",
+          "M",
+          "VV"
+        ]
+      },
+      {
+        "title": "Paahdettuja kasviksia",
+        "properties": [
+          "E",
+          "G",
+          "H",
+          "M",
+          "VV"
+        ]
+      },
+      {
+        "title": "Intialaista kalkkunakormaa",
+        "properties": [
+          "E",
+          "G",
+          "H",
+          "L"
+        ]
+      },
+      {
+        "title": "Paahdettuja chiliperunoita",
+        "properties": [
+          "E",
+          "G",
+          "M",
+          "VV"
+        ]
+      }
+    ],
     "2027-01-04": [
       {
         "title": "Marokkolaisia kasvispihvejä",
